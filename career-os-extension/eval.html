@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Career OS Evaluation</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>body { max-width: 1100px; margin: 0 auto; padding: 20px; }</style>
+</head>
+<body>
+  <header>
+    <h1>Evaluation runner</h1>
+    <span class="muted">Runs every task in data/eval_set.json on each selected model, using your saved profile and API keys.</span>
+  </header>
+
+  <section>
+    <div class="row">
+      <label class="row"><input type="checkbox" id="use_gemini" checked style="width:auto"> Gemini</label>
+      <label class="row"><input type="checkbox" id="use_openai" checked style="width:auto"> OpenAI</label>
+      <label class="row">Delay between calls (s) <input type="number" id="delay" value="7" min="0" style="width:70px"></label>
+      <button id="runBtn" class="primary">Run evaluation</button>
+    </div>
+    <div id="log" class="status"></div>
+  </section>
+
+  <section>
+    <h3>Runs</h3>
+    <table>
+      <thead>
+        <tr><th>Task</th><th>Model</th><th>Valid 1st try</th><th>Retried</th><th>Final valid</th><th>Fit (expected)</th><th>Recommendation (allowed)</th><th>Task success</th><th>First token</th><th>Latency</th><th>Cost</th><th>Errors</th></tr>
+      </thead>
+      <tbody id="runsBody"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h3>Results table (Markdown for RESULTS.md)</h3>
+    <pre id="markdown"></pre>
+    <div class="row">
+      <button id="copyMd">Copy Markdown</button>
+      <button id="downloadJson">Download raw runs (JSON)</button>
+    </div>
+  </section>
+
+  <script type="module" src="eval.js"></script>
+</body>
+</html>

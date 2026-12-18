@@ -1,0 +1,28 @@
+{
+  "name": "Example Candidate",
+  "headline": "Data Scientist moving into GenAI engineering",
+  "skills": ["Python", "SQL", "scikit-learn", "Airflow", "AWS"],
+  "education": [{ "degree": "B.Tech, Computer Science", "institution": "Example University", "year": 2019 }],
+  "experiences": [
+    {
+      "id": "ACME_CHURN",
+      "company": "Acme Bank",
+      "role": "Data Scientist",
+      "dates": "2021-2024",
+      "problem": "Customer churn was only noticed after accounts closed.",
+      "what_i_did": "Built and deployed a gradient-boosted churn model with weekly batch scoring.",
+      "tech": ["Python", "XGBoost", "SQL", "Airflow"],
+      "impact": "Retention campaigns targeted with the model cut churn by 8% in the pilot segment."
+    },
+    {
+      "id": "SIDE_RAG",
+      "company": null,
+      "role": "Personal project",
+      "dates": "2025",
+      "problem": "Searching my own notes was slow.",
+      "what_i_did": "Built a retrieval-augmented Q&A app over my notes with embeddings and a vector store.",
+      "tech": ["Python", "LangChain", "FAISS", "Gemini API"],
+      "impact": "Working prototype; no production users."
+    }
+  ]
+}

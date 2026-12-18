@@ -1,0 +1,75 @@
+{
+  "description": "Baseline task set: 10 job-description summaries scored against data/profile.json. expected = human-labelled ground truth.",
+  "tasks": [
+    {
+      "id": "01_grab_ds_payments",
+      "category": "strong",
+      "source": "https://www.grab.careers/en/jobs/744000162688899/data-scientist-analytics-financial-services-payments/",
+      "jd": "Data Scientist, Analytics, Financial Services - Payments\nCompany: Grab\nLocation: Singapore\nExperience: 0-3 years\n\nUse SQL and Python to analyze customer payment and transaction behavior, solve business and product problems, build dashboards and metric definitions, support experimentation, and deliver actionable insights to product and business stakeholders. Use AI tools to accelerate analytics and automate repetitive work.",
+      "expected": { "fit_min": 8, "fit_max": 9, "recommendations": ["apply", "apply_with_tailoring"] }
+    },
+    {
+      "id": "02_airwallex_sds_lending",
+      "category": "strong",
+      "source": "https://careers.airwallex.com/job/9a620994-db83-4dca-b9bd-0e5c792cf2f3/senior-data-scientist-algorithm-lending/",
+      "jd": "Senior Data Scientist, Algorithm (Lending)\nCompany: Airwallex\nLocation: Singapore\nLevel: Senior\n\nDevelop ML-based credit and fraud risk decision systems. Translate business requirements into analytical frameworks, build models and decision strategies, monitor performance, and collaborate with product, engineering and operations teams to deliver measurable business outcomes. Requires Python, SQL, strong analytical skills and preferably credit or fraud experience.",
+      "expected": { "fit_min": 7, "fit_max": 9, "recommendations": ["apply", "apply_with_tailoring"] }
+    },
+    {
+      "id": "03_grab_sds_finserv",
+      "category": "strong",
+      "source": "https://www.grab.careers/en/jobs/744000162429629/senior-data-scientist-analytics-financial-services/",
+      "jd": "Senior Data Scientist, Analytics, Financial Services\nCompany: Grab\nLocation: Singapore\nLevel: Senior (4+ years)\n\nPartner with product, design, engineering and business teams to improve financial products across payments, cards, deposits and investments. Analyze customer behavior and transactions, define product metrics, conduct A/B tests, investigate product performance, build scalable analytical solutions and influence product strategy.",
+      "expected": { "fit_min": 7, "fit_max": 8, "recommendations": ["apply", "apply_with_tailoring"] }
+    },
+    {
+      "id": "04_h2o_ai_engineer",
+      "category": "adjacent",
+      "source": "https://h2oai.applytojob.com/apply/xDZpu6UBMY/AI-Engineer",
+      "jd": "AI Engineer\nCompany: H2O.ai\nLocation: Singapore\nLevel: Mid-level\n\nBuild and deploy end-to-end enterprise AI applications, agentic systems, LLM solutions and production ML pipelines. Own data exploration, model development, API integration and deployment. Build scalable backend services, integrate AI into enterprise environments and deliver measurable outcomes for customers.",
+      "expected": { "fit_min": 6, "fit_max": 8 }
+    },
+    {
+      "id": "05_airwallex_sds_onboarding",
+      "category": "adjacent",
+      "source": "https://careers.airwallex.com/job/0290e51c-829a-42be-bf23-280aae665637/senior-data-scientist-algorithm-onboarding/",
+      "jd": "Senior Data Scientist, Algorithm (Onboarding)\nCompany: Airwallex\nLocation: Singapore\nLevel: Senior\n\nBuild data science and machine learning solutions for customer onboarding and identity verification. Apply statistics, causal reasoning and ML to improve onboarding decisions. Operate and monitor production models, collaborate with product, engineering, risk and compliance, and balance customer growth with fraud prevention and regulatory requirements.",
+      "expected": { "fit_min": 6, "fit_max": 8 }
+    },
+    {
+      "id": "06_maersk_ai_ml_engineer",
+      "category": "adjacent",
+      "source": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/india-bengaluru-560064/ai-ml-engineer--data-engineering---ai-focus-_r195249-2",
+      "jd": "AI/ML Engineer, Data Engineering + AI Focus\nCompany: Maersk\nLocation: Bengaluru\n\nDevelop scalable AI and ML applications with data engineering foundations. Build LLM applications, RAG pipelines and workflow automation. Develop reliable data pipelines, deploy containerized services, integrate models into cloud environments, and ensure scalability, observability and measurable business impact.",
+      "expected": { "fit_min": 6, "fit_max": 8 }
+    },
+    {
+      "id": "07_grab_sds_transaction_platform",
+      "category": "stretch",
+      "source": "https://www.grab.careers/en/jobs/744000159071309/senior-data-scientist-business-transaction-platform/",
+      "jd": "Senior Data Scientist, Business & Transaction Platform\nCompany: Grab\nLocation: Singapore\nLevel: Senior\n\nBuild scalable machine learning and deep learning systems for prediction, classification and forecasting. Develop production LLM applications and ML pipelines, work with distributed data processing frameworks, benchmark models, run online and offline evaluations, and integrate ML capabilities into large-scale platforms. PyTorch, Spark and transformer models expected.",
+      "expected": { "fit_min": 5, "fit_max": 7 }
+    },
+    {
+      "id": "08_amgen_mle",
+      "category": "stretch",
+      "source": "https://careers.amgen.com/en/job/hyderabad/machine-learning-engineer/87/102556064032",
+      "jd": "Machine Learning Engineer\nCompany: Amgen\nLocation: Hyderabad\nExperience: 4+ years\n\nBuild and deploy production ML applications using Python, SQL, scikit-learn, PyTorch or TensorFlow. Develop feature engineering and data pipelines, implement CI/CD and model lifecycle management, deploy on cloud infrastructure, and monitor model performance. Experience with Docker, Kubernetes and distributed data processing is expected.",
+      "expected": { "fit_min": 4, "fit_max": 6, "recommendations": ["stretch", "skip", "apply_with_tailoring"] }
+    },
+    {
+      "id": "09_airwallex_sds_regulatory",
+      "category": "stretch",
+      "source": "https://careers.airwallex.com/job/c54f9e87-56f0-4bb1-9dce-fbf3b0b7060/senior-data-scientist-analytics-regulatory-reporting/",
+      "jd": "Senior Data Scientist, Analytics (Regulatory Reporting)\nCompany: Airwallex\nLocation: Singapore\nLevel: Senior\n\nOwn regulatory reporting analytics, risk management and compliance insights. Investigate anomalies and audit findings, identify root causes, build scalable reporting and analytics platforms, implement modular and tested SQL transformations, and lead analytical standards across teams. Requires 5+ years of SQL and risk management experience.",
+      "expected": { "fit_min": 3, "fit_max": 5, "recommendations": ["stretch", "skip"] }
+    },
+    {
+      "id": "10_michaelpage_dataops",
+      "category": "poor",
+      "source": "https://www.michaelpage.com.sg/job-detail/dataops-engineer-mlops-ai/ref/jn-122026-7165324",
+      "jd": "DataOps Engineer (MLOps & AI)\nCompany: Michael Page (client role)\nLocation: Singapore\nLevel: Mid-senior\n\nDesign and maintain CI/CD pipelines for ML models and analytical applications. Build MLOps workflows, manage AWS infrastructure using Terraform and infrastructure-as-code, deploy workloads using Docker, Kubernetes, ECS and EKS, and implement monitoring, observability, security and automated deployment. Requires strong hands-on AWS, DevOps, MLOps and platform engineering experience.",
+      "expected": { "fit_min": 1, "fit_max": 3, "recommendations": ["skip"] }
+    }
+  ]
+}

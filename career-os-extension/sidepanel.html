@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Career OS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Career OS</h1>
+    <span class="muted">JD Analyzer</span>
+  </header>
+
+  <details id="settingsBox">
+    <summary>Config <span class="muted">(from .env)</span></summary>
+    <div id="configStatus"></div>
+  </details>
+
+  <details id="profileBox">
+    <summary>Career profile <span id="profileSummary" class="muted"></span></summary>
+    <textarea id="profileInput" rows="10" spellcheck="false" placeholder='{"name": "...", "experiences": [{"id": "...", ...}]}'></textarea>
+    <div class="row">
+      <button id="loadBundledProfile">Load data/profile.json</button>
+      <button id="saveProfile">Save profile</button>
+    </div>
+    <div id="profileStatus" class="muted"></div>
+  </details>
+
+  <section>
+    <label for="jdInput">Job description</label>
+    <textarea id="jdInput" rows="9" placeholder="Paste a job description, or open a job posting and click 'Grab from page'."></textarea>
+    <div class="row">
+      <button id="grabJd">Grab from page</button>
+      <select id="providerSelect" aria-label="Model">
+        <option value="gemini">Gemini</option>
+        <option value="openai">OpenAI</option>
+      </select>
+      <button id="analyzeBtn" class="primary">Analyze</button>
+    </div>
+  </section>
+
+  <section id="runBox" hidden>
+    <div id="status" class="status"></div>
+    <pre id="stream"></pre>
+  </section>
+
+  <section id="result" hidden></section>
+
+  <footer><a href="eval.html" target="_blank">Open evaluation runner</a></footer>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

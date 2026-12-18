@@ -1,0 +1,664 @@
+[
+  {
+    "taskId": "01_grab_ds_payments",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 8,
+      "fit_max": 9,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": false,
+    "retried": true,
+    "finalValid": true,
+    "fitScore": 9,
+    "recommendation": "apply",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 3610,
+    "latencyMs": 17011,
+    "usage": {
+      "inputTokens": 6082,
+      "outputTokens": 748
+    },
+    "costUsd": 0.0036945999999999997,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": [
+          "Reply is not parseable JSON: Unterminated string in JSON at position 5 (line 2 column 4)"
+        ]
+      },
+      {
+        "attempt": 2,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "01_grab_ds_payments",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 8,
+      "fit_max": 9,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 8,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1884,
+    "latencyMs": 6441,
+    "usage": {
+      "inputTokens": 2685,
+      "outputTokens": 908
+    },
+    "costUsd": 0.00609975,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "02_airwallex_sds_lending",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 7,
+      "fit_max": 9,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 8,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1918,
+    "latencyMs": 32125,
+    "usage": {
+      "inputTokens": 3019,
+      "outputTokens": 711
+    },
+    "costUsd": 0.0026831999999999997,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "02_airwallex_sds_lending",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 7,
+      "fit_max": 9,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 6,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": false,
+    "recommendationOk": true,
+    "taskSuccess": false,
+    "ttftMs": 1301,
+    "latencyMs": 5805,
+    "usage": {
+      "inputTokens": 2690,
+      "outputTokens": 871
+    },
+    "costUsd": 0.005937,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "03_grab_sds_finserv",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 7,
+      "fit_max": 8,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 7,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 5620,
+    "latencyMs": 24080,
+    "usage": {
+      "inputTokens": 3016,
+      "outputTokens": 774
+    },
+    "costUsd": 0.0028398000000000004,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "03_grab_sds_finserv",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 7,
+      "fit_max": 8,
+      "recommendations": [
+        "apply",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 6,
+    "recommendation": "stretch",
+    "fitInRange": false,
+    "recommendationOk": false,
+    "taskSuccess": false,
+    "ttftMs": 1149,
+    "latencyMs": 4844,
+    "usage": {
+      "inputTokens": 2687,
+      "outputTokens": 653
+    },
+    "costUsd": 0.00495375,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "04_h2o_ai_engineer",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 9,
+    "recommendation": "apply",
+    "fitInRange": false,
+    "recommendationOk": true,
+    "taskSuccess": false,
+    "ttftMs": 1521,
+    "latencyMs": 27024,
+    "usage": {
+      "inputTokens": 3012,
+      "outputTokens": 843
+    },
+    "costUsd": 0.0030111,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "04_h2o_ai_engineer",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 8,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1458,
+    "latencyMs": 6611,
+    "usage": {
+      "inputTokens": 2681,
+      "outputTokens": 739
+    },
+    "costUsd": 0.00533625,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "05_airwallex_sds_onboarding",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 7,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 7488,
+    "latencyMs": 30321,
+    "usage": {
+      "inputTokens": 3015,
+      "outputTokens": 736
+    },
+    "costUsd": 0.0027445,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "05_airwallex_sds_onboarding",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 5,
+    "recommendation": "stretch",
+    "fitInRange": false,
+    "recommendationOk": true,
+    "taskSuccess": false,
+    "ttftMs": 1144,
+    "latencyMs": 6175,
+    "usage": {
+      "inputTokens": 2688,
+      "outputTokens": 848
+    },
+    "costUsd": 0.005832,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "06_maersk_ai_ml_engineer",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 9,
+    "recommendation": "apply",
+    "fitInRange": false,
+    "recommendationOk": true,
+    "taskSuccess": false,
+    "ttftMs": 2373,
+    "latencyMs": 31243,
+    "usage": {
+      "inputTokens": 3007,
+      "outputTokens": 718
+    },
+    "costUsd": 0.0026971,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "06_maersk_ai_ml_engineer",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 6,
+      "fit_max": 8
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 7,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1286,
+    "latencyMs": 6004,
+    "usage": {
+      "inputTokens": 2682,
+      "outputTokens": 756
+    },
+    "costUsd": 0.0054135,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "07_grab_sds_transaction_platform",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 5,
+      "fit_max": 7
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 7,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1446,
+    "latencyMs": 31625,
+    "usage": {
+      "inputTokens": 3018,
+      "outputTokens": 842
+    },
+    "costUsd": 0.0030104,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "07_grab_sds_transaction_platform",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 5,
+      "fit_max": 7
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 6,
+    "recommendation": "stretch",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 899,
+    "latencyMs": 5677,
+    "usage": {
+      "inputTokens": 2690,
+      "outputTokens": 886
+    },
+    "costUsd": 0.0060045,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "08_amgen_mle",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 4,
+      "fit_max": 6,
+      "recommendations": [
+        "stretch",
+        "skip",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 6,
+    "recommendation": "stretch",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1907,
+    "latencyMs": 43641,
+    "usage": {
+      "inputTokens": 3017,
+      "outputTokens": 860
+    },
+    "costUsd": 0.0030551,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "08_amgen_mle",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 4,
+      "fit_max": 6,
+      "recommendations": [
+        "stretch",
+        "skip",
+        "apply_with_tailoring"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 5,
+    "recommendation": "stretch",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 1153,
+    "latencyMs": 5326,
+    "usage": {
+      "inputTokens": 2690,
+      "outputTokens": 886
+    },
+    "costUsd": 0.0060045,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "09_airwallex_sds_regulatory",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 3,
+      "fit_max": 5,
+      "recommendations": [
+        "stretch",
+        "skip"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 5,
+    "recommendation": "stretch",
+    "fitInRange": true,
+    "recommendationOk": true,
+    "taskSuccess": true,
+    "ttftMs": 2549,
+    "latencyMs": 16373,
+    "usage": {
+      "inputTokens": 3017,
+      "outputTokens": 444
+    },
+    "costUsd": 0.0020150999999999997,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "taskId": "09_airwallex_sds_regulatory",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 3,
+      "fit_max": 5,
+      "recommendations": [
+        "stretch",
+        "skip"
+      ]
+    },
+    "firstTryValid": false,
+    "retried": false,
+    "finalValid": false,
+    "fitScore": null,
+    "recommendation": null,
+    "fitInRange": false,
+    "recommendationOk": false,
+    "taskSuccess": false,
+    "ttftMs": null,
+    "latencyMs": null,
+    "usage": null,
+    "costUsd": null,
+    "errors": [
+      "Request failed: HTTP 503: {\n  \"error\": {\n    \"message\": \"The server is overloaded or not ready yet. Please try again later.\",\n    \"type\": \"service_unavailable_error\",\n    \"param\": null,\n    \"code\": \"server_is_overloaded\"\n  }\n}"
+    ],
+    "attempts": []
+  },
+  {
+    "taskId": "10_michaelpage_dataops",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "expected": {
+      "fit_min": 1,
+      "fit_max": 3,
+      "recommendations": [
+        "skip"
+      ]
+    },
+    "firstTryValid": false,
+    "retried": false,
+    "finalValid": false,
+    "fitScore": null,
+    "recommendation": null,
+    "fitInRange": false,
+    "recommendationOk": false,
+    "taskSuccess": false,
+    "ttftMs": null,
+    "latencyMs": null,
+    "usage": null,
+    "costUsd": null,
+    "errors": [
+      "Request failed: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    ],
+    "attempts": []
+  },
+  {
+    "taskId": "10_michaelpage_dataops",
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "expected": {
+      "fit_min": 1,
+      "fit_max": 3,
+      "recommendations": [
+        "skip"
+      ]
+    },
+    "firstTryValid": true,
+    "retried": false,
+    "finalValid": true,
+    "fitScore": 5,
+    "recommendation": "apply_with_tailoring",
+    "fitInRange": false,
+    "recommendationOk": false,
+    "taskSuccess": false,
+    "ttftMs": 883,
+    "latencyMs": 5552,
+    "usage": {
+      "inputTokens": 2710,
+      "outputTokens": 803
+    },
+    "costUsd": 0.005646,
+    "errors": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "errors": []
+      }
+    ]
+  }
+]

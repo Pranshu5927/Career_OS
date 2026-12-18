@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Career OS - JD Analyzer",
+  "version": "0.1.0",
+  "description": "Analyze a job description against your career profile with streaming, schema-validated LLM output.",
+  "permissions": ["storage", "sidePanel", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.openai.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Career OS"
+  }
+}
